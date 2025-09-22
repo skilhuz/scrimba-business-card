@@ -1,0 +1,79 @@
+body {
+    margin: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+h3 {
+    font-size: 32px;
+    font-weight: bolder;
+    color: #ffc300;
+}
+
+h4 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 18px;
+    font-weight: lighter;
+    
+}
+
+.avatar {
+    width: 260px;
+    border-radius: 2px 252px 2px 252px;
+    padding-right: 24px;
+    
+}
+
+.card {
+    width: 640px;
+    border-radius: 2px 252px 2px 252px;
+    border-left: 16px solid #ffc300;
+    border-bottom: 16px solid #ffc300;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: end;
+    background: #001d3d;
+    color: #f9f7f3;
+    
+    box-shadow: 10px 10px 8px #e6e6e6;
+    
+}
+
+
+    
+.info {
+    padding-right: 40px;
+    line-height: 12px;
+
+} 
+ 
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layouts
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
